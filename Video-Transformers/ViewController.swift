@@ -37,7 +37,21 @@ class ViewController: UIViewController {
     
     override func viewDidLoad() {
         super.viewDidLoad()
-        
+
+        guard [kApiKey, kSessionId, kToken, kClientToken].allSatisfy({ !$0.isEmpty }) else {
+            let message = UILabel()
+            message.text = "Set the OpenTok credentials and Banuba client token to start a call."
+            message.textAlignment = .center
+            message.numberOfLines = 0
+            message.translatesAutoresizingMaskIntoConstraints = false
+            view.addSubview(message)
+            NSLayoutConstraint.activate([
+                message.centerYAnchor.constraint(equalTo: view.centerYAnchor),
+                message.leadingAnchor.constraint(equalTo: view.layoutMarginsGuide.leadingAnchor),
+                message.trailingAnchor.constraint(equalTo: view.layoutMarginsGuide.trailingAnchor),
+            ])
+            return
+        }
         doConnect()
     }
     
@@ -113,7 +127,7 @@ class ViewController: UIViewController {
         }
     }
     
-    let banubaTransformer = BanubaTransformer() // Create an instance of CustomTransformer
+    lazy var banubaTransformer = BanubaTransformer()
 
     @objc func showTransformers() {
         banubaTransformer.loadEffect(name: "CubemapEverest")

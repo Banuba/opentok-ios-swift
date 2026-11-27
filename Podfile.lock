@@ -1,134 +1,122 @@
 PODS:
-  - BanubaSdk (1.8.0):
-    - BNBAcneEyebagsRemoval (= 1.8.0)
-    - BNBBackground (= 1.8.0)
-    - BNBBody (= 1.8.0)
-    - BNBEffectPlayer (= 1.8.0)
-    - BNBEyes (= 1.8.0)
-    - BNBFaceTracker (= 1.8.0)
-    - BNBFaceTrackerLite (= 1.8.0)
-    - BNBHair (= 1.8.0)
-    - BNBHands (= 1.8.0)
-    - BNBLips (= 1.8.0)
-    - BNBNeurobeautyMakeup (= 1.8.0)
-    - BNBOcclusion (= 1.8.0)
-    - BNBScripting (= 1.8.0)
-    - BNBSdkApi (= 1.8.0)
-    - BNBSdkCore (= 1.8.0)
-    - BNBSkin (= 1.8.0)
-    - BNBWatch (= 1.8.0)
-  - BNBAcneEyebagsRemoval (1.8.0):
-    - BNBEffectPlayer (= 1.8.0)
-    - BNBFaceTracker (= 1.8.0)
-    - BNBScripting (= 1.8.0)
-    - BNBSdkCore (= 1.8.0)
-  - BNBBackground (1.8.0):
-    - BNBEffectPlayer (= 1.8.0)
-    - BNBScripting (= 1.8.0)
-    - BNBSdkCore (= 1.8.0)
-  - BNBBody (1.8.0):
-    - BNBEffectPlayer (= 1.8.0)
-    - BNBScripting (= 1.8.0)
-    - BNBSdkCore (= 1.8.0)
-  - BNBEffectPlayer (1.8.0)
-  - BNBEyes (1.8.0):
-    - BNBEffectPlayer (= 1.8.0)
-    - BNBFaceTracker (= 1.8.0)
-    - BNBScripting (= 1.8.0)
-    - BNBSdkCore (= 1.8.0)
-  - BNBFaceTracker (1.8.0):
-    - BNBEffectPlayer (= 1.8.0)
-    - BNBScripting (= 1.8.0)
-    - BNBSdkCore (= 1.8.0)
-  - BNBFaceTrackerLite (1.8.0):
-    - BNBEffectPlayer (= 1.8.0)
-    - BNBScripting (= 1.8.0)
-    - BNBSdkCore (= 1.8.0)
-  - BNBHair (1.8.0):
-    - BNBEffectPlayer (= 1.8.0)
-    - BNBScripting (= 1.8.0)
-    - BNBSdkCore (= 1.8.0)
-  - BNBHands (1.8.0):
-    - BNBEffectPlayer (= 1.8.0)
-    - BNBScripting (= 1.8.0)
-    - BNBSdkCore (= 1.8.0)
-  - BNBLips (1.8.0):
-    - BNBEffectPlayer (= 1.8.0)
-    - BNBFaceTracker (= 1.8.0)
-    - BNBScripting (= 1.8.0)
-    - BNBSdkCore (= 1.8.0)
-  - BNBNeurobeautyMakeup (1.8.0):
-    - BNBEffectPlayer (= 1.8.0)
-    - BNBFaceTracker (= 1.8.0)
-    - BNBScripting (= 1.8.0)
-    - BNBSdkCore (= 1.8.0)
-  - BNBOcclusion (1.8.0):
-    - BNBEffectPlayer (= 1.8.0)
-    - BNBFaceTracker (= 1.8.0)
-    - BNBScripting (= 1.8.0)
-    - BNBSdkCore (= 1.8.0)
-  - BNBScripting (1.8.0)
-  - BNBSdkApi (1.8.0):
-    - BNBSdkCore (= 1.8.0)
-  - BNBSdkCore (1.8.0)
-  - BNBSkin (1.8.0):
-    - BNBEffectPlayer (= 1.8.0)
-    - BNBScripting (= 1.8.0)
-    - BNBSdkCore (= 1.8.0)
-  - BNBWatch (1.8.0):
-    - BNBEffectPlayer (= 1.8.0)
-    - BNBScripting (= 1.8.0)
-    - BNBSdkCore (= 1.8.0)
+  - BanubaSdk (1.18.5):
+    - BNBAcne (= 1.18.5)
+    - BNBBackground (= 1.18.5)
+    - BNBEffectPlayer (= 1.18.5)
+    - BNBEyes (= 1.18.5)
+    - BNBFaceAttributes (= 1.18.5)
+    - BNBFaceTracker (= 1.18.5)
+    - BNBHair (= 1.18.5)
+    - BNBHands (= 1.18.5)
+    - BNBLightSourceDetector (= 1.18.5)
+    - BNBLips (= 1.18.5)
+    - BNBMakeup (= 1.18.5)
+    - BNBScripting (= 1.18.5)
+    - BNBSdkApi (= 1.18.5)
+    - BNBSdkCore (= 1.18.5)
+    - BNBSkin (= 1.18.5)
+  - BNBAcne (1.18.5):
+    - BNBEffectPlayer (= 1.18.5)
+    - BNBFaceTracker (= 1.18.5)
+    - BNBScripting (= 1.18.5)
+    - BNBSdkCore (= 1.18.5)
+  - BNBBackground (1.18.5):
+    - BNBEffectPlayer (= 1.18.5)
+    - BNBScripting (= 1.18.5)
+    - BNBSdkCore (= 1.18.5)
+  - BNBEffectPlayer (1.18.5)
+  - BNBEyes (1.18.5):
+    - BNBEffectPlayer (= 1.18.5)
+    - BNBFaceTracker (= 1.18.5)
+    - BNBScripting (= 1.18.5)
+    - BNBSdkCore (= 1.18.5)
+  - BNBFaceAttributes (1.18.5):
+    - BNBEyes (= 1.18.5)
+    - BNBFaceTracker (= 1.18.5)
+    - BNBHair (= 1.18.5)
+    - BNBSdkCore (= 1.18.5)
+    - BNBSkin (= 1.18.5)
+  - BNBFaceTracker (1.18.5):
+    - BNBEffectPlayer (= 1.18.5)
+    - BNBScripting (= 1.18.5)
+    - BNBSdkCore (= 1.18.5)
+  - BNBHair (1.18.5):
+    - BNBEffectPlayer (= 1.18.5)
+    - BNBScripting (= 1.18.5)
+    - BNBSdkCore (= 1.18.5)
+  - BNBHands (1.18.5):
+    - BNBEffectPlayer (= 1.18.5)
+    - BNBScripting (= 1.18.5)
+    - BNBSdkCore (= 1.18.5)
+  - BNBLightSourceDetector (1.18.5):
+    - BNBFaceTracker (= 1.18.5)
+    - BNBSdkCore (= 1.18.5)
+  - BNBLips (1.18.5):
+    - BNBEffectPlayer (= 1.18.5)
+    - BNBFaceTracker (= 1.18.5)
+    - BNBScripting (= 1.18.5)
+    - BNBSdkCore (= 1.18.5)
+  - BNBMakeup (1.18.5):
+    - BNBEffectPlayer (= 1.18.5)
+    - BNBFaceTracker (= 1.18.5)
+    - BNBLips (= 1.18.5)
+    - BNBScripting (= 1.18.5)
+    - BNBSdkCore (= 1.18.5)
+    - BNBSkin (= 1.18.5)
+  - BNBScripting (1.18.5)
+  - BNBSdkApi (1.18.5):
+    - BNBSdkCore (= 1.18.5)
+  - BNBSdkCore (1.18.5)
+  - BNBSkin (1.18.5):
+    - BNBEffectPlayer (= 1.18.5)
+    - BNBScripting (= 1.18.5)
+    - BNBSdkCore (= 1.18.5)
   - OTXCFramework (2.26.0)
 
 DEPENDENCIES:
-  - BanubaSdk
+  - BanubaSdk (= 1.18.5)
   - OTXCFramework (= 2.26.0)
 
 SPEC REPOS:
   https://github.com/sdk-banuba/banuba-sdk-podspecs.git:
     - BanubaSdk
-    - BNBAcneEyebagsRemoval
+    - BNBAcne
     - BNBBackground
-    - BNBBody
     - BNBEffectPlayer
     - BNBEyes
+    - BNBFaceAttributes
     - BNBFaceTracker
-    - BNBFaceTrackerLite
     - BNBHair
     - BNBHands
+    - BNBLightSourceDetector
     - BNBLips
-    - BNBNeurobeautyMakeup
-    - BNBOcclusion
+    - BNBMakeup
     - BNBScripting
     - BNBSdkApi
     - BNBSdkCore
     - BNBSkin
-    - BNBWatch
   trunk:
     - OTXCFramework
 
 SPEC CHECKSUMS:
-  BanubaSdk: e5bda70d484c964f7231153b10b3134400465879
-  BNBAcneEyebagsRemoval: 29060f944dadc6275948b9d5ab1c70eb73ad5a71
-  BNBBackground: d51283b75292513a9567e45075b33ddbbcba3d07
-  BNBBody: 363749aa8b43b6b0d058903266a5cb09f4e4d850
-  BNBEffectPlayer: 45632f6ec7ca058fac189d96ed79291357901f58
-  BNBEyes: 373948191f3ddd6eb6d33fcf4e6e5ce9191644bb
-  BNBFaceTracker: f857220f48c34f32655dfc36a3819cb7fc2e34c1
-  BNBFaceTrackerLite: edc91df28b7f65657217a95dfd78ef783773d189
-  BNBHair: 086637d382dd406c763d0b5615561bc67f4edb1d
-  BNBHands: d44e30055d5aaa127dbc9acdf8d58a688fbcc9b3
-  BNBLips: c811906c5968d14191fc68862b718e6bfa919f85
-  BNBNeurobeautyMakeup: 32ba3b8831683bd4583dee1db8d70f3bda53b45a
-  BNBOcclusion: cfc22cd7982039862de4719ebb2f8557611142a8
-  BNBScripting: 9fa74ee95fd392055ad7fe2b0148363dfa9a78c5
-  BNBSdkApi: ae2f65846ef447b30fe88ae8fdfc2f3cf413a3e7
-  BNBSdkCore: a6f3d04664f0159560cbed1ea35379c8bda78ff3
-  BNBSkin: 3883e38fad131699ec10bf52d9c9c9177e939a22
-  BNBWatch: 617266f3cfac6880c008e4ae3699cff297b37238
+  BanubaSdk: 4e14b7e2bcb1c809d3afdae838936bf11ab65b51
+  BNBAcne: 95f4d6333cbc700560ddd0da255e8c9576a1062b
+  BNBBackground: efd2e7de7a01321283a92bd54062c93d6115b9ff
+  BNBEffectPlayer: 2924b865a9cb2fd875c87632932522741fbca652
+  BNBEyes: 1f3578727b2a68fcbd59dca29e213dd04b77843b
+  BNBFaceAttributes: 78ae79349107cf07b55b31068dce3cb0fcb78cf9
+  BNBFaceTracker: f0903e23273f625a8655ce99c154d0a86eb226e1
+  BNBHair: d0192a02ae8709d7f76cc361f08a9e970c068233
+  BNBHands: 73a3a4b140c523ab3b3499f6d9e7e558eaa83086
+  BNBLightSourceDetector: a8f10eb25bd5733c2f7497c0002b2c657cb6023d
+  BNBLips: 7161c976fe39ac461666956b848855682e9a28f1
+  BNBMakeup: b3989c638d5f30f1c2bcf8638ef4d0ea2d7d9d3c
+  BNBScripting: 2860fb51b7a78dbd858e9e9109cbd636fa8e1c4f
+  BNBSdkApi: ecc756d2f8139a6b2eb5d08731bbd7b6a76ee1e7
+  BNBSdkCore: e07b7aac02223e7c22fff4fc6a08f6bb5e079dbb
+  BNBSkin: 9820d9a4919e43920b8b9909ddd8d36c2878d21e
   OTXCFramework: f538d67b53a82f00ba1d0b94a45f750b246268f7
 
-PODFILE CHECKSUM: 3fa85d3d5c612a6c992053fc7ffeb36a5435f5fa
+PODFILE CHECKSUM: 63a99c6afa4ed40fa0076737c1b11b7ff97e7655
 
-COCOAPODS: 1.12.1
+COCOAPODS: 1.16.2
